@@ -5,11 +5,14 @@
     - title: AI Consultant
       dates: Apr 2025 – Present
       points:
-        - Managing an LLM model-serving infrastructure on Kubernetes, running on an HPC cluster.
-        - Deploying and operating large language models with KServe and vLLM.
+        - Part of the team running an LLM serving platform on Kubernetes on an HPC cluster, with KServe and vLLM.
+        - Serving around 10 open-weight models (gpt-oss, GLM 5.3, GLM 5.3 Flash) to about 200 daily users, a number still growing, with roughly 1 billion tokens per day.
+        - Handling most of the model deployments; I also managed supporting services such as log monitoring with Grafana Loki and Alloy.
+        - Contributed to an AI gateway that routes user requests to the best-fit model through a task-complexity classifier. Built its first training-data pipeline on user requests logged in MLflow, covering preprocessing, similarity-based deduplication, LLM-as-a-judge scoring and a weighted formula for the overall complexity score. Now redesigning the gateway for stability and future needs.
     - title: Analyst
       dates: Sep 2022 – Apr 2025
       points:
+        - Started the LLM serving work, testing Llama 3 8B, 70B and 405B (including fine-tuned and quantized versions) with vLLM and KServe.
         - Built 10+ Splunk pipelines based on summary indexes and designed 5+ dashboards for data monitoring and visualisation.
         - Developed a correlation engine that aggregates data through association rules (Python, Pandas, mlxtend).
         - Benchmarked deep learning models from AWS, Azure, GCP and Hugging Face for speaker recognition and diarisation.

@@ -6,15 +6,18 @@
 - name: Hugging Face Agents Course
   issuer: Hugging Face
   date: Jun 2025
+  url: https://huggingface.co/datasets/agents-course/final-certificates/resolve/main/certificates/cbrugo/2025-07-01.png
 - name: AI Agents Fundamentals
   issuer: Hugging Face
   date: May 2025
 - name: Machine Learning Masterclass
   issuer: Data Masters
   date: Mar 2025
+  url: https://data-masters-srl.verified.cv/it/verify/92317155676253
 - name: Generative AI with Large Language Models
   issuer: DeepLearning.AI and AWS
   date: Apr 2024
+  url: https://www.coursera.org/account/accomplishments/verify/RTC4FWL426PK
 - name: Splunk Core Certified Power User
   issuer: Splunk
   date: Sep 2023
@@ -33,3 +36,4 @@
 - name: Machine Learning (Stanford)
   issuer: Coursera
   date: Aug 2020
+  url: https://www.coursera.org/account/accomplishments/certificate/RNBYBS6FH5L4
